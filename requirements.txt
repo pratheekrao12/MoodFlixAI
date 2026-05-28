@@ -1,0 +1,7 @@
+streamlit
+pandas
+scikit-learn
+opencv-python
+requests
+pillow
+plotly
